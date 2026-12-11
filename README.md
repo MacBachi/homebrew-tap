@@ -4,11 +4,13 @@ Homebrew casks for my own macOS apps.
 
 ```bash
 brew install --cask macbachi/tap/blueskyship
+brew install --cask macbachi/tap/littlenotebucket
 ```
 
 | Cask | App |
 |---|---|
 | `blueskyship` | [BlueSkyship](https://github.com/MacBachi/BlueSkyship) |
+| `littlenotebucket` | [LittleNoteBucket](https://github.com/MacBachi/LittleNoteBucket) |
 
 ## Updates
 
